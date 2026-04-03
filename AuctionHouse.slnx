@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AuctionHouse.Tests/AuctionHouse.Tests.csproj" />
+  <Project Path="AuctionHouse/AuctionHouse.csproj" />
+</Solution>
