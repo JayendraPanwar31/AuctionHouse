@@ -1,6 +1,6 @@
 # AuctionHouse API
 
-A comprehensive ASP.NET Core Web API for managing an online auction house system. Built with .NET 10.0, Entity Framework Core, and SQLite, featuring JWT authentication and Swagger documentation.
+A comprehensive ASP.NET Core Web API for managing an online auction house system. Built with .NET 10.0, Entity Framework Core, and SQLitegh auth login --with-token, featuring JWT authentication and Swagger documentation.
 
 ## Features
 
